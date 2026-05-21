@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de prácticas – Salta</title>
+</head>
+<body>
+
+    <!-- MENU DE NAVEGACION -->
+    <nav>
+        <ul style="list-style-type: none;">
+            <li><a href="#institucion">Institución</a></li>
+            <li><a href="#plan">Plan de estudios</a></li>
+            <li><a href="#multimedia">Multimedia</a></li>
+            <li><a href="#registro">Registro</a></li>
+        </ul>
+    </nav>
+
+    <!-- SECCION INSTITUCION -->
+    <section id="institucion">
+
+        <h1>portal profecionalizante</h1>
+
+        <h2>Instituto Superior del Milagro N° 8207</h2>
+
+        <h3>Carrera de Análisis de Sistemas</h3>
+
+        <p>
+            El portal de prácticas profesionalizantes permite a los estudiantes
+            acceder a información académica y oportunidades de formación.
+        </p>
+
+        <p>
+            La carrera de <strong>Análisis de Sistemas</strong> prepara
+            profesionales capaces de diseñar soluciones tecnológicas.
+        </p>
+
+        <p>
+            Los alumnos desarrollan habilidades en
+            <em>programación</em>,
+            <strong>bases de datos</strong> y
+            <em>gestión de proyectos</em>.
+        </p>
+
+    </section>
+
+    <!-- LISTA DE DESCRIPCION -->
+    <section>
+
+        <h2>Tecnologías utilizadas</h2>
+
+        <dl>
+            <dt>HTML5</dt>
+            <dd>Lenguaje de marcado utilizado para estructurar páginas web.</dd>
+
+            <dt>Git</dt>
+            <dd>Sistema de control de versiones distribuido.</dd>
+
+            <dt>GitHub</dt>
+            <dd>Plataforma para alojar repositorios y colaborar en proyectos.</dd>
+        </dl>
+
+    </section>
+
+    <!-- PLAN DE ESTUDIOS -->
+    <section id="plan">
+
+        <h2>Plan de estudios</h2>
+
+        <table border="1">
+
+            <caption>Materias del semestre</caption>
+
+            <thead>
+                <tr>
+                    <th>Materia</th>
+                    <th>Profesor</th>
+                    <th>Carga Horaria</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Análisis de Sistemas</td>
+                    <td>Juan Pérez</td>
+                    <td>6 horas</td>
+                </tr>
+
+                <tr>
+                    <td>Programación</td>
+                    <td>María Gómez</td>
+                    <td>8 horas</td>
+                </tr>
+
+                <tr>
+                    <td>Base de Datos</td>
+                    <td>Carlos López</td>
+                    <td>5 horas</td>
+                </tr>
+            </tbody>
+
+        </table>
+
+        <h2>Pasos para inscripción</h2>
+
+        <ol reversed>
+            <li>Presentar documentación requerida</li>
+            <li>Completar formulario online</li>
+            <li>Seleccionar institución</li>
+            <li>Revisar requisitos</li>
+            <li>Ingresar al portal</li>
+        </ol>
+
+    </section>
+
+    <!-- MULTIMEDIA -->
+    <section id="multimedia">
+
+        <h2>Multimedia</h2>
+
+        <!-- IMAGEN -->
+        <img 
+            src="img/logo.png"
+            alt="Logo institucional"
+            width="300"
+            height="200"
+            loading="lazy"
+        >
+
+        <br><br>
+
+        <!-- VIDEO -->
+        <video controls muted poster="img/poster.jpeg" width="500">
+
+            <source src="video/presentacion.mp4" type="video/mp4">
+
+            Tu navegador no soporta videos.
+
+        </video>
+
+        <br><br>
+
+        <!-- AUDIO -->
+        <audio controls preload="none">
+
+            <source src="audio/audio.mpeg" type="audio/mpeg">
+
+            Tu navegador no soporta audio.
+
+        </audio>
+
+        <br><br>
+
+        <!-- MAPA -->
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3623.909020548615!2d-65.411664!3d-24.782932"
+            width="600"
+            height="450"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy">
+        </iframe>
+
+    </section>
+
+    <!-- FORMULARIO -->
+    <section id="registro">
+
+        <h2>Registro de estudiantes</h2>
+
+        <form action="#" method="POST">
+
+            <!-- NOMBRE -->
+            <label for="nombre">Nombre:</label>
+            <input 
+                type="text"
+                id="nombre"
+                name="nombre"
+                required
+            >
+
+            <br><br>
+
+            <!-- APELLIDO -->
+            <label for="apellido">Apellido:</label>
+            <input
+                type="text"
+                id="apellido"
+                name="apellido"
+                required
+            >
+
+            <br><br>
+
+            <!-- DNI -->
+            <label for="dni">DNI:</label>
+            <input
+                type="number"
+                id="dni"
+                name="dni"
+                maxlength="8"
+            >
+
+            <br><br>
+
+            <!-- EMAIL -->
+            <label for="email">Correo electrónico:</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+            >
+
+            <br><br>
+
+            <!-- SELECT -->
+            <label for="turno">Turno:</label>
+
+            <select id="turno" name="turno">
+
+                <option disabled selected>
+                    Seleccione un turno
+                </option>
+
+                <option>Mañana</option>
+                <option>Tarde</option>
+                <option>Noche</option>
+
+            </select>
+
+            <br><br>
+
+            <!-- RADIO BUTTONS -->
+            <p>Sede:</p>
+
+            <input
+                type="radio"
+                id="salta"
+                name="sede"
+                value="Salta"
+            >
+
+            <label for="salta">Salta</label>
+
+            <input
+                type="radio"
+                id="oran"
+                name="sede"
+                value="Orán"
+            >
+
+            <label for="oran">Orán</label>
+
+            <br><br>
+
+            <!-- CHECKBOXES -->
+            <p>Tecnologías de interés:</p>
+
+            <input
+                type="checkbox"
+                id="html"
+                name="tecnologias"
+                checked
+            >
+
+            <label for="html">HTML5</label>
+
+            <input
+                type="checkbox"
+                id="css"
+                name="tecnologias"
+            >
+
+            <label for="css">CSS3</label>
+
+            <input
+                type="checkbox"
+                id="js"
+                name="tecnologias"
+            >
+
+            <label for="js">JavaScript</label>
+
+            <input
+                type="checkbox"
+                id="git"
+                name="tecnologias"
+            >
+
+            <label for="git">Git</label>
+
+            <br><br>
+
+            <!-- TEXTAREA -->
+            <label for="comentarios">
+                Comentarios adicionales:
+            </label>
+
+            <br>
+
+            <textarea
+                id="comentarios"
+                name="comentarios"
+                rows="6"
+                cols="50">
+            </textarea>
+
+            <br><br>
+
+            <!-- BOTON -->
+            <button type="submit">
+                Enviar registro
+            </button>
+
+        </form>
+
+    </section>
+
+</body>
+</html>
